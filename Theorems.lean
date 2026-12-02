@@ -2,3 +2,7 @@
 import Theorems.TuranKubilius.A
 import Theorems.TuranKubilius.B
 import Theorems.TuranKubilius.Equiv
+import Theorems.TuranKubilius.Count
+import Theorems.TuranKubilius.Quad
+import Theorems.TuranKubilius.Asym
+import Theorems.TuranKubilius.Proof

@@ -1,0 +1,14 @@
+{
+  "slug": "TuranKubilius",
+  "issue": "TuriMath/turan-kubilius-inequality#1",
+  "tier": 3,
+  "source": "Tenenbaum, Introduction to Analytic and Probabilistic Number Theory, Thm III.3.1 (via Wikipedia, Turán–Kubilius inequality)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Nat.multiplicative_factorization", "Nat.Ioc_filter_dvd_card_eq_div", "Nat.floor_div_eq_div", "Nat.Prime.pow_dvd_iff_le_factorization", "Chebyshev.pi_le_log4_mul_div", "Nat.primesLE_card_eq_primeCounting", "Finset.sum_sq_le_sum_mul_sum_of_sq_le_mul", "Real.natLog_le_logb", "Real.tendsto_pow_log_div_mul_add_atTop"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proof: f(n)=sum over prime powers q||n, split q^2<=x (small) / q^2>x (large). Large: distinct large prime powers have product > x so no cross terms (diagonal only). Small: 4-term floor inclusion-exclusion gives O(1) per pair, total <= 4 (sum_{q<=sqrt x} q) B^2 = o(x) B^2 since #prime powers <= y is o(y) (Chebyshev bound from Mathlib). |u+v|^2<=2|u|^2+2|v|^2 gives constant 2. epsilon = (8*W_small + 2*W_all/floor x)/x, one epsilon for all f. No Mertens needed. Helper modules Count/Quad/Asym."
+}
