@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+fd44b79d074e0c31bd83c6452537db6632f5202e789985188b5e0b07f88401db  Theorems/TuranKubilius/A.lean
+c76d9d113602066e2ae9f49791ee48c9a9091325c5694a6b4e0229e0cb45688c  Theorems/TuranKubilius/B.lean
+7e3398f859c893c4315c6b5bbe3c029649699c79f499fdd4246e932ad4f06452  Theorems/TuranKubilius/Equiv.lean
